@@ -22,6 +22,18 @@ No ads, no accounts, no tracking — everything runs on your device.
 - **GMS Doze** — applies Doze to Google Play services to cut its background drain.
 - **Root + LSPosed powered** — deep system-level control that a normal app can't get.
 
+## Screenshots
+
+![Main screen](screenshots/01_main_screen.png)
+
+![Endurance Mode and whitelist](screenshots/02_endurance_mode_whitelist.png)
+
+![Doze engine](screenshots/03_doze_engine.png)
+
+![Wakelock and alarm rules](screenshots/04_wakelock_rules.png)
+
+![Low Battery Mode](screenshots/05_low_battery_stage2.png)
+
 ## Requirements
 
 - A **rooted** Android device
