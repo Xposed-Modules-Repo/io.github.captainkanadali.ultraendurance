@@ -93,7 +93,7 @@ The more of the above you include, the faster it can be looked at. Reports from 
 
 ## Contact
 
-**Contact & Donations:** Ultraendurance@gmail.com
+**Contact & Donations:** Ultraenduranceapp@gmail.com
 Questions or bug reports — logs help more than anything.
 
 ---
