@@ -44,7 +44,7 @@ No ads, no accounts, no tracking — everything runs on your device.
 
 ## Installation
 
-1. Download `UltraEndurance_v2.5.43.apk` from the **Releases** page.
+1. Download `UltraEndurance_v2.5.44.apk` from the **Releases** page.
 2. Install the APK.
 3. Open **LSPosed (or Vector) → Modules**, find **UltraEndurance** and enable it. Keep the recommended scope (system framework).
 4. **Reboot** the device.
